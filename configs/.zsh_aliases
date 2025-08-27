@@ -1,0 +1,31 @@
+# ==== basic ====
+alias ..="cd .."
+alias ...="cd ../.."
+
+alias lah="ls -lahF"
+alias lha="ls -lahF"
+alias ll="ls -lhF"
+
+alias rmr="rm -r"
+alias rmrf="rm -rf"
+
+alias pg="ping google.com"
+alias pya="ping yandex.ru"
+
+alias c="clear"
+alias cl="clear"
+
+alias x="exit"
+alias ex="exit"
+
+# ==== bluetooth ====
+alias blon="sudo systemctl start bluetooth"
+alias bloff="sudo systemctl stop bluetooth"
+
+# ==== git ====
+alias gst="git status"
+alias gad="git add ."
+alias gadd="git add -A"
+alias gc="git commit -m"
+
+
